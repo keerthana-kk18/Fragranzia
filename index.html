@@ -1,0 +1,943 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <!-- <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"> -->
+</head>
+<style>
+   .ms-lg-6 {
+        margin-left: 6rem !important;
+    }
+      .user-icon {
+        background-color: white;
+        border-radius: 50%;
+        width: 32px;
+        height: 32px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        transition: background-color 0.3s ease, transform 0.3s ease;
+        cursor: pointer;
+    }   
+     .user-icon:hover {
+        transform: scale(1.2);
+    }
+  #carouselExampleAutoplaying {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
+}
+
+.carousel-inner {
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.carousel-item {
+  position: relative;
+  overflow-x: hidden; /* Prevent horizontal scroll on smaller screens */
+}
+
+.carousel-item img.w-100 {
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+.carousel-caption {
+  position: absolute;
+  left: 100px;
+  top: 35px;
+  text-align: left;
+  color: #fff;
+  max-width: 60%;
+  z-index: 2;
+}
+
+.carousel-caption h2 {
+  font-size: 2.5rem;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.carousel-caption p {
+  font-size: 1.2rem;
+  font-weight: 400;
+}
+
+.carousel-caption input[type="button"] {
+  background-color: white;
+  color: black;
+  border: none;
+  border-radius: 5px;
+  width: 110px;
+  height: 40px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.image-container {
+  position: absolute;
+  top: 20px;
+  right: 150px;
+  width: 400px;
+  height: auto;
+  max-width: 35%;
+  z-index: 1;
+  box-sizing: border-box;
+  
+}
+
+.image-container img.position-absolute {
+  position: absolute;
+  top: 50px;
+  right: -90px;
+  width: 75%;
+  object-fit: contain;
+}
+
+.carousel-indicators {
+  bottom: 20px;
+  z-index: 2;
+}
+
+.carousel-indicators button {
+  border-radius: 50% !important;
+  width: 12px !important;
+  height: 12px !important;
+  background-color: #fff !important;
+  border: none !important;
+  margin: 0 6px !important;
+  opacity: 0.5 !important;
+  transition: all 0.3s ease !important;
+  transform: scale(1) !important;
+}
+
+.carousel-indicators button.active {
+  opacity: 1 !important;
+  transform: scale(1.6) !important;
+}
+
+@media (max-width: 992px) {
+  .carousel-caption {
+    left: 5%;
+    top: 20px;
+    max-width: 70%;
+  }
+
+  .carousel-caption h2 {
+    font-size: 2rem;
+  }
+
+  .carousel-caption p {
+    font-size: 1rem;
+  }
+
+  .carousel-caption input[type="button"] {
+    width: 100px;
+    height: 35px;
+    font-size: 0.9rem;
+  }
+
+  .image-container {
+    right: 5%;
+    width: 250px;
+    max-width: 40%;
+  }
+
+  .image-container img.position-absolute {
+    right: 0;
+    top: 40px;
+    width: 70%;
+  }
+}
+
+@media (max-width: 576px) {
+  .carousel-caption h2 {
+    font-size: 1.6rem;
+  }
+
+
+.carousel-caption p{
+  font-size: 0.9rem;
+
+}
+
+.image-container {
+  right: 5%;
+    width: 200px;
+    max-width: 45%;
+
+}
+
+.image-container img.position-absolute {
+  right: 0;
+    top: 30px;
+    width: 65%
+}
+}
+.newspaper {
+            column-count: 3;
+            column-gap: 50px;
+            padding: 30px;
+        }
+        .feature {
+            display: flex;
+            break-inside: avoid;
+            margin-bottom: 30px;
+        }
+        .feature img {
+            width: 52px;
+            height: 52px;
+            margin-top: 15px;
+            margin-right: 20px;
+        }
+       .feature h4,.feature p {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+        }
+        .feature p {
+            margin-left: 0;
+            margin-top: 5px;
+        }
+        @media (max-width: 1024px) {
+            .newspaper {
+                column-count: 2;
+                padding: 40px;
+                column-gap: 30px;
+            }
+        }
+        @media (max-width: 768px) {
+            .newspaper {
+                column-count: 1;
+                padding: 30px;
+                column-gap: 20px;
+            }
+            .feature {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+          .feature img {
+                margin-bottom: 10px;
+                margin-right: 0;
+            }
+            .feature p {
+                margin-left: 0;
+            }
+        }
+        @media (max-width: 480px) {
+            .newspaper {
+                padding: 20px;
+            }
+            .feature h4 {
+                font-size: 16px;
+            }
+            .feature p {
+                font-size: 14px;
+            }
+        }
+         .image-container {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            max-width: 100%;
+            height: auto;
+        }
+
+        .shape-image {
+            width: 100%;
+            max-width: 350px;
+            height: auto;
+            border-top-left-radius: 80px;
+            border-bottom-right-radius: 80px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+            transition: all 0.6s ease-in-out;
+            cursor: pointer;
+        }
+
+         .shape-image:hover {
+            border-top-right-radius: 20%;
+            border-bottom-left-radius: 20%;
+            border-top-left-radius: 0;
+            border-bottom-right-radius: 0;
+            transform: scale(1.1);
+            box-shadow: 0 8px 16px rgba(0, 0, 0, 0.3);
+        }
+        .newarrival-row {
+      display: flex;
+      gap: 1rem;
+      flex-wrap: nowrap;
+    }
+
+  .newarrival-card { 
+    flex: 1;
+    position: relative;
+    height: 70vh;
+    border-radius: 12px;
+    display: flex;
+    align-items: flex-end;    
+    justify-content: flex-start;
+    padding: 20px;
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+    cursor: pointer;
+    transition: flex 0.5s ease, transform 0.4s ease;
+  }
+
+    .newarrival-card:first-child {
+      flex: 1.8;
+    }
+
+    .newarrival-card .overlay {
+      position: absolute;
+      inset: 0;
+      background: rgba(0,0,0,0.3);
+      border-radius: 12px;
+      transition: background 0.3s ease;
+    }
+
+    .newarrival-text {
+      position: relative;
+      color: #fff;
+      font-size: 1.8rem;
+      font-weight: bold;
+      opacity: 0.9;
+      transform: rotate(-90deg); 
+      margin-bottom: 20%;   
+      margin-left:-3%;  
+    }
+
+    .newarrival-row:hover .newarrival-card {
+      flex: 0.9; 
+    }
+
+    .newarrival-row:hover .newarrival-card:hover {
+      flex: 1; 
+      transform: scale(1.02); 
+    }
+
+
+    .newarrival-card:hover .newarrival-text {
+      opacity: 1;
+    }
+    /* @media : .newarrival-card {
+    height: 40vh;
+  } */
+
+  .newarrival-text {
+    font-size: 1.4rem;
+    margin-bottom: 15%;
+  }
+  .category-card::after 
+    {
+      content: "";
+      position: absolute;
+      top: 0; left: 0;
+      width: 100%; height: 100%;
+      background: rgba(0, 0, 0, 0.4);
+      transition: background 0.3s ;
+    }
+
+    .category-card:hover
+     {
+      transform: scale(1.03);
+      border: 2px solid #9b59b6;
+    }
+    .category-card:hover::after
+       {
+      background: rgba(0, 0, 0, 0.2);
+       } 
+     .category-text {
+      position: absolute;
+      left: 15px;
+      bottom: 20px;
+      writing-mode: vertical-rl;
+      transform: rotate(180deg);
+      color: #fff;
+      font-weight: bold;
+      font-size: 1.7rem;
+      letter-spacing: 1px;
+      z-index: 2;
+    }
+  .category-card {
+    transition: transform 0.3s ease;
+  }
+  .category-circle {
+  width: 180px;  
+  height: 180px; 
+  border-radius: 50%;
+  border: 4px solid#efeeee;
+  overflow: hidden;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+#scrollWrapper {
+  overflow-x: hidden;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+  width: 100%;
+  max-width: 1300px;
+  margin: 0 auto;
+  padding: 0 15px;
+}
+
+#scrollWrapper::-webkit-scrollbar {
+  display: none;
+}
+.card {
+  width: 390px; /* or 320px */
+}
+
+/* .carousel-inner {
+  overflow: visible; 
+} */
+</style>
+<body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script>
+    <nav class="navbar navbar-expand-lg bg-body-tertiary px-4">
+        <div class="container-fluid">
+            <h4 class="mb-0 fw-bold ms-lg-6" style="color: rgb(38, 38, 79);">Fragranzia</h4>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent"
+                aria-controls="navbarContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarContent">
+                <div class=" d-flex align-items-center gap-4 flex-wrap mt-3 mt-lg-0" style="margin-left: 450px;">
+                    <div class="navbar-nav d-flex align-items-center flex-wrap gap-3 mb-0">
+                        <li class="nav-item">
+                            <a class="nav-link active" aria-current="page" href="index.html" style="color: rgb(38, 38, 79);">Home</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="products.html" style="color: rgb(38, 38, 79);">Products</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="#" style="color: rgb(38, 38, 79);">Gifting</a>
+                        </li>
+                        <li class="nav-item">
+                            <a class="nav-link" href="about.html" style="color: rgb(38, 38, 79);">About</a>
+                        </li>
+                    </div>
+                    <form class="d-flex" role="search">
+                        <div class="input-group" style="max-width: 200px;">
+                            <span class="input-group-text bg-white rounded-start-pill px-2">
+                                <img src="search.png" alt="Search" style="width: 18px; height: 18px;">
+                            </span>
+                            <input type="search" class="form-control border-start-0 rounded-end-pill" placeholder="Search Here" aria-label="Search" style="padding-left: 8px;">
+                        </div>
+                    </form>
+                    <div class="d-flex align-items-center gap-2 me-lg-5">
+                      <a href="cart.html">  
+                        <div class="shadow user-icon">
+                            <img src="shopping-cart.png" alt="cart" class="cart-img" style="width: 18px; height: 18px;">
+                        </div>
+                      </a>
+                        <div class="shadow user-icon">
+                            <img src="lets-icons_bell.png" alt="bell" class="bell-img" style="width: 18px; height: 18px;">
+                        </div>
+                      <a href="login.html">  
+                        <div class="shadow user-icon">
+                            <img src="user (1).png" alt="user" class="user-img" style="width: 18px; height: 18px;">
+                        </div>
+                      </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <div class="fw-bold d-flex justify-content-center align-items-center tex-center px-3" style="background-color: rgb(38, 38, 79); width: 100%; color: white; height: auto; min-height: 37px; margin-top: 20px; padding-top: 15px;">
+        <p>ENJOY FESTIVE DISCOUNTS!FREE SHIPPING ABOVE 999!</p>
+    </div>
+    
+
+    <div id="scrollWrapper" class="custom-carousel-wrapper  mt-4">
+        <div id="carouselExampleAutoplaying" class="carousel slide" data-bs-ride="carousel" data-bs-interval="3000">
+            <div class="carousel-indicators">
+                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Slide 1"></button>
+                <button type="button" data-bs-target="#carouselExampleAutoplaying" data-bs-slide-to="1" aria-label="Slide 2"></button>
+            </div>
+            <div class="carousel-inner">
+                <div class="carousel-item active">
+                    <!-- <div class="carousel-bg" style="background-color: rgb(212,160,23);"> -->
+                        <img src="bgimg2.png" class="d-block w-100" alt="img1" style="background-color: rgb(212,160,23);">
+                    <!-- </div> -->
+                    <div class="carousel-caption">
+                        <h2>Discover perfumes that<br>celebrate individuality</h2>
+                        <p>Every moment with an unforgettable<br>essence</p><br>
+                        <input type="button" value="Shop Now">
+                    </div>
+                    <div class="image-container">
+                        <img src="perfumeor1.png" class="img-fluid" alt="img" >
+                        <img src="perfumeor2.png" class="img-fluid position-absolute" alt="img">
+                    </div>
+                </div>
+                <div class="carousel-item">
+                    <!-- <div class="carousel-bg" style="background-color: rgb(11,60,93);"> -->
+                        <img src="bgimg.png" class="img-fluid w-100" alt="img1" style="background-color: rgb(11,60,93);">
+                    <!-- </div> -->
+                    <div class="carousel-caption text-start">
+                        <h2>Discover perfumes that<br>celebrate individuality</h2>
+                        <p>Every moment with an unforgettable<br>essence</p><br>
+                        <input type="button" value="Shop Now" >
+                    </div>
+
+                    <div class="image-container">
+                        <img src="perfume1.png" class="img-fluid" alt="img">
+                        <img src="perfume2.png" class="img-fluid position-absolute" alt="img">
+                    </div>
+                </div>
+   
+            </div>
+        </div>
+    </div>
+    <div class="container-fluid px-4 mt-5">
+        <div class="d-flex flex-wrap justify-content-center g-3">
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card" style="border-radius: 20px; background-color: #e7e7e7; position: relative;  height: 220px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="font-family: Poppins; font-weight: 600; font-size: 28px; line-height: 1.2;">Unlock Exclusive<br>Offers</h5>
+                        <p class="card-text" style="font-family: Poppins; font-weight: 400; font-size: 20px; line-height: 1.2;">Discover special deals<br>tailored just for you!</p>
+                    </div>
+                    <img src="orangeperfume.png" class="img-fluid" style="position: absolute; width: 220px; height: auto; top: 0; right: -20px; max-height: 100%; object-fit: contain; ">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card text-center" style="border-radius: 20px; background-color: #ececec; position: relative; height: 220px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="font-family: Poppins; font-weight: 600; font-size: 25px; line-height: 1.2;">Gift a Scent to your loved one.</h5>
+                        <p class="card-text" style="font-family: Poppins; font-weight: 400; font-size: 18px;">Make your love more beautiful</p>
+                    </div>
+                    <img src="blackperfume.png" class="img-fluid" style="position: absolute; width: 250px; height: auto; bottom: 1px; left: 50%; transform: translateX(-50%); max-width: 100%; object-fit: contain;">
+                </div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4 d-flex justify-content-center">
+                <div class="card " style="border-radius: 20px; background-color: #eae5e8; position: relative; height: 220px;">
+                    <div class="card-body">
+                        <h5 class="card-title" style="font-family: Poppins; font-weight: 600; font-size: 28px; line-height: 1.2;">Luxury Scents<br>Starting at ₹4,000</h5>
+                    </div>
+                    <img src="shop.png" class="img-fluid" style="position: absolute; width: 180px; height: auto; bottom: -5px; left: -5px; max-width: 100%; object-fit: contain;">
+                    <img src="shopperfume.png" class="img-fluid" style="position: absolute; width: 245px; height: auto; bottom: 1px; left: 170px; max-width: 100%; object-fit: contain;">
+                </div>
+            </div>
+       </div>
+   </div>
+   <!-- <style>
+        .newspaper {
+            column-count: 3;
+            column-gap: 50px;
+            padding: 30px;
+        }
+        .feature {
+            display: flex;
+            break-inside: avoid;
+            margin-bottom: 30px;
+        }
+        .feature img {
+            width: 52px;
+            height: 52px;
+            margin-top: 15px;
+            margin-right: 20px;
+        }
+       .feature h4,.feature p {
+            font-family: 'Poppins', sans-serif;
+            margin: 0;
+        }
+        .feature p {
+            margin-left: 0;
+            margin-top: 5px;
+        }
+        @media (max-width: 1024px) {
+            .newspaper {
+                column-count: 2;
+                padding: 40px;
+                column-gap: 30px;
+            }
+        }
+        @media (max-width: 768px) {
+            .newspaper {
+                column-count: 1;
+                padding: 30px;
+                column-gap: 20px;
+            }
+            .feature {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+          .feature img {
+                margin-bottom: 10px;
+                margin-right: 0;
+            }
+            .feature p {
+                margin-left: 0;
+            }
+        }
+        @media (max-width: 480px) {
+            .newspaper {
+                padding: 20px;
+            }
+            .feature h4 {
+                font-size: 16px;
+            }
+            .feature p {
+                font-size: 14px;
+            }
+        }
+   </style> -->
+<div style="border: 1px solid #ddd; border-radius: 12px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);height: auto; max-width: 1300px; margin: 100px auto; "> 
+   <div class="newspaper">
+        <div class="feature">
+            <img src="hugeicons_delivery-truck-02.png" alt="delivery icon">
+            <div>
+                <h4 class="fw-bold">Fast & Reliable Delivery</h4>
+                <p>Get your orders delivered on<br>time, every time.</p> 
+            </div>      
+        </div>
+        <div class="feature">
+            <img src="tdesign_secured.png" alt="payment icon">
+            <div>
+                <h4 class="fw-bold">Secure Payments</h4>
+                <p>Shop with confidence using our<br>encrypted payment gateways.</p> 
+            </div>      
+        </div>
+        <div class="feature">
+            <img src="fluent_person-support-20-regular.png" alt="support icon">
+            <div>
+                <h4 class="fw-bold">24/7 Customer Support</h4>
+                <p>We're here to assist you anytime,<br>anywhere.</p> 
+            </div>      
+        </div>
+   </div>
+</div>
+<div style="display: flex; justify-content: space-between; flex-wrap: wrap; padding: 0 5vw 30px 5vw;">
+  <h4 style="margin-left: -25px; font-weight: bold;">Featured Collections</h4>
+  <div style="display: flex; gap: 10px;">
+    <button style="width: 40px; height: 40px; border-radius: 50%; background-color: #fff; border: 1px solid #ccc; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center;">
+      <img src="Vector.png" style="width: 10px; max-width: 100%; height: auto;">
+    </button>
+    <button style="width: 40px; height: 40px; border-radius: 50%; background-color: #fff; border: 1px solid #ccc; font-size: 1.2rem; cursor: pointer; display: flex; align-items: center; justify-content: center;">
+      <img src="ic_round-navigate-next.png" style="width: 19px; max-width: 100%; height: auto;">
+    </button>
+  </div>
+</div>
+<!-- <div>
+      <button class="btn btn-light rounded-circle shadow me-2">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="btn btn-light rounded-circle shadow">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div> -->
+
+   <div class="container-fluid">
+  <div id="scrollWrapper" class="d-flex flex-nowrap flex-sm-wrap flex-md-nowrap overflow-auto px-3" style="gap: 2rem; scroll-behavior: smooth;">
+    <div class="scroll-container d-flex flex-wrap flex-md-nowrap">
+      
+      <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+        <img src="Group 1.png" class="position-absolute top-0 start-0 m-3 z-1 img-fluid" 
+             style="width: 150px;padding-left: 20px;" alt="New">
+        <img src="AUTOGRAPH_EDP_100ML_1 2 (1).png" class="shape-image w-100 img-fluid">
+        <p class="text-start pt-4 mb-2 fs-6 fw-bold">autograph eau de parfum 100ml <br> for Men</p>
+        <p><span class="fw-bold fs-5">RS 999</span> 
+           <span class="text-decoration-line-through text-muted fs-6">RS 2000</span></p>
+        <button class="btn w-100 mb-3" 
+                style="background-color: rgb(38, 38, 79);color: white;">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+        <img src="AUTOGRAPH_EDP_100ML_1 2 (2).png" class="shape-image w-100 img-fluid">
+        <img src="Group 1.png" class="position-absolute top-0 start-0 m-3 z-1 img-fluid" 
+             style="width: 150px;padding-left: 20px;" alt="New">
+        <p class="text-start pt-4 mb-2 fs-6 fw-bold">Royal eau de parfum 100ml <br> for Men</p>
+        <p><span class="fw-bold fs-5">RS 650</span> 
+           <span class="text-decoration-line-through text-muted fs-6">RS 2000</span></p>
+        <button class="btn w-100 mb-3" 
+                style="background-color: rgb(38, 38, 79);color: white;">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+        <img src="Group 1.png" class="position-absolute top-0 start-0 m-3 z-1 img-fluid" 
+             style="width: 150px;padding-left: 20px;" alt="New">
+        <img src="AUTOGRAPH_EDP_100ML_1 2 (3).png" class="shape-image w-100 img-fluid">
+        <p class="text-start pt-4 mb-2 fs-6 fw-bold">Royal eau de parfum 100ml <br> for Men</p>
+        <p><span class="fw-bold fs-5">RS 650</span> 
+           <span class="text-decoration-line-through text-muted fs-6">RS 2000</span></p>
+        <button class="btn w-100 mb-3" 
+                style="background-color: rgb(38, 38, 79);color: white;">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+        <img src="Group 1.png" class="position-absolute top-0 start-0 m-3 z-1 img-fluid" 
+             style="width: 150px;padding-left: 20px;" alt="New">
+        <img src="AUTOGRAPH_EDP_100ML_1 2 (6).png" class="shape-image w-100 img-fluid">
+        <p class="text-start pt-4 mb-2 fs-6 fw-bold">Kyros Eau De Parfum 100ml<br> for Men</p>
+        <p><span class="fw-bold fs-5">RS 899</span> 
+           <span class="text-decoration-line-through text-muted fs-6">RS 2000</span></p>
+        <button class="btn w-100 mb-3" 
+                style="background-color: rgb(38, 38, 79);color: white;">
+          Add to Cart
+        </button>
+      </div>
+
+      <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+        <img src="Group 1.png" class="position-absolute top-0 start-0 m-3 z-1 img-fluid" 
+             style="width: 150px;padding-left: 20px;" alt="New">
+        <img src="AUTOGRAPH_EDP_100ML_1 2 (5).png" class="shape-image w-100 img-fluid">
+        <p class="text-start pt-4 mb-2 fs-6 fw-bold">autograph eau de parfum 100ml<br> for Men</p>
+        <p><span class="fw-bold fs-5">RS 650</span> 
+           <span class="text-decoration-line-through text-muted fs-6">RS 2000</span></p>
+        <button class="btn w-100 mb-3" 
+                style="background-color: rgb(38, 38, 79);color: white;">
+          Add to Cart
+        </button>
+      </div>
+
+    </div>
+  </div>
+</div>
+
+
+
+   <div class="container-fluid">
+  <div class="row justify-content-center">
+    <div class="col-12">
+      <h2 class="pt-5 pb-5 text-center mx-auto px-2 px-md-5" 
+          style="text-align: center; padding: -1px;
+          font-weight: 300; font-family: 'Merriweather', serif; font-family: 'Poppins';
+          line-height: 1.3; letter-spacing: 0.5px; color: #0b0b0b;">
+        <center>
+          "It's an art. A craft. A science. At Fragranzia, we're in the<br>
+          business of creating memories that last forever<br>
+          through our fragrances."
+        </center>
+      </h2>
+    </div>
+  </div>
+</div>
+
+
+</style>
+
+    <div class="container py-5">
+  <div class="newarrival-row">
+
+    <div class="newarrival-card" style="background-image: url('front-view-expensive-perfume-light-table-scent\ 1.png');">
+      <div class="overlay"></div>
+      <div class="newarrival-text">New Arrivals</div>
+    </div>
+
+    <div class="newarrival-card" style="background-image: url('caucasian-woman-applying-perfume-her-neck\ 1.png');">
+      <div class="overlay"></div>
+      <div class="newarrival-text">Limited Edition</div>
+    </div>
+
+    <div class="newarrival-card" style="background-image: url('small-perfume-bottle-with-black-lid-decorated-with-cinnamon-stick\ 1.png');">
+      <div class="overlay"></div>
+      <div class="newarrival-text">Best Sellers</div>
+    </div>
+
+  </div>
+</div>
+  
+<div class="container py-4 px-2 pb-3 pt-5">
+  <div class="d-flex justify-content-between align-items-center mb-5 pt-5">
+    <h5 class="fs-4 fw-bold m-0">
+      Explore <span style="color: rgb(17, 57, 97);">Categories</span>
+    </h5>
+    <a href="#" class="text-decoration-underline fw-semibold" style="color: black;">
+      See All
+    </a>
+  </div>
+
+
+  <div class="row text-center justify-content-center justify-content-md-start g-4"> 
+
+    <div class="col-6 col-sm-4 col-md-2">
+      <div class="category-circle mx-auto">
+        <img src="SONGOFOUD_EDP_75ML_1 1.png" alt="Good Girl" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+      <div class="mt-2 fw-medium">Eau De Parfum</div>
+    </div>
+
+    <div class="col-6 col-sm-4 col-md-3">
+      <div class="category-circle mx-auto">
+        <img src="AURUM_CONCENTRATED_10ML_1 1.png" alt="Gold Essence" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+      <div class="mt-2 fw-medium">Concentrated</div>
+    </div>
+
+    <div class="col-6 col-sm-4 col-md-2">
+      <div class="category-circle mx-auto">
+        <img src="OUDMUSK_EDP_100ML_1.png" alt="OUD MOOD" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+      <div class="mt-2 fw-medium">Deodorants</div>
+    </div>
+
+    <div class="col-6 col-sm-4 col-md-3">
+      <div class="category-circle mx-auto">
+        <img src="FACIN8_EDP_100ML_1.png" alt="Tuxedo" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+      <div class="mt-2 fw-medium">Body Mist</div>
+    </div>
+
+    <div class="col-6 col-sm-4 col-md-2">
+      <div class="category-circle mx-auto">
+        <img src="Mizyaan_ClasscOud_CP.png" alt="Luxury Blends" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+      <div class="mt-2 fw-medium">Combo</div>
+    </div>
+
+  </div>
+</div>
+
+<div class="container mt-4 pb-4 pt-5">
+  <div class="d-flex flex-wrap justify-content-between align-items-center mb-3">
+<h5 class="fs-3 fw-bold ms-n3" >Offer Zone</h5>
+     <div class="mt-3 mt-md-0">
+      <button class="btn btn-light rounded-circle shadow me-2">
+        <i class="fas fa-chevron-left"></i>
+      </button>
+      <button class="btn btn-light rounded-circle shadow">
+        <i class="fas fa-chevron-right"></i>
+      </button>
+    </div>
+  </div>
+</div>
+
+<div id="scrollWrapper" 
+     class="d-flex flex-wrap flex-md-nowrap overflow-auto px-3" 
+     style="gap: 2rem; scroll-behavior: smooth;">
+  <div class="scroll-container d-flex flex-wrap flex-md-nowrap">
+
+    <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+      <img src="AUTOGRAPH_EDP_100ML_1 2 (17).png" class="shape-image w-100 img-fluid">
+      <p class="text-start pt-4 mb-2 fs-6 fw-bold">Royal eau de parfum 100ml <br> for Men</p>
+      <p><span class="fw-bold fs-5">RS 650</span> 
+         <span class="text-decoration-line-through text-muted fs-6">RS 1400</span></p>
+      <button class="btn w-100 mb-3" 
+              style="background-color: rgba(0, 53, 75, 1);color: white;">Add to Cart</button>
+    </div>
+
+    <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+      <img src="AUTOGRAPH_EDP_100ML_1 2 (2).png" class="shape-image w-100 img-fluid">
+      <p class="text-start pt-4 mb-2 fs-6 fw-bold">Kyros Eau De Parfum 100ml <br> for Men</p>
+      <p><span class="fw-bold fs-5">RS 899</span> 
+         <span class="text-decoration-line-through text-muted fs-6">RS 2000</span></p>
+      <button class="btn w-100 mb-3" 
+              style="background-color: rgba(0, 53, 75, 1);color: white;">Add to Cart</button>
+    </div>
+
+    <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+      <img src="AUTOGRAPH_EDP_100ML_1 2 (5).png" class="shape-image w-100 img-fluid">
+      <p class="text-start pt-4 mb-2 fs-6 fw-bold">Royal eau de parfum 100ml <br> for Men</p>
+      <p><span class="fw-bold fs-5">RS 650</span> 
+         <span class="text-decoration-line-through text-muted fs-6">RS 1400</span></p>
+      <button class="btn w-100 mb-3" style="background-color: rgba(0, 53, 75, 1);color: white;">Add to Cart</button>
+    </div>
+
+    <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+      <img src="AUTOGRAPH_EDP_100ML_1 2 (3).png" class="shape-image w-100 img-fluid">
+      <p class="text-start pt-4 mb-2 fs-6 fw-bold">autograph eau de parfum 100ml<br> for Men</p>
+      <p><span class="fw-bold fs-5">RS 999</span> 
+         <span class="text-decoration-line-through text-muted fs-6">RS 2241</span></p>
+      <button class="btn w-100 mb-3" style="background-color: rgba(0, 53, 75, 1);color: white;">Add to Cart</button>
+    </div>
+
+    <div class="col-auto text-start px-4 position-relative" style="min-width: 220px;"> 
+      <img src="AUTOGRAPH_EDP_100ML_1 2 (1).png" class="shape-image w-100 img-fluid">
+      <p class="text-start pt-4 mb-2 fs-6 fw-bold">autograph eau de parfum 100ml<br> for Men</p>
+      <p><span class="fw-bold fs-5">RS 650</span> 
+         <span class="text-decoration-line-through text-muted fs-6">RS 1400</span></p>
+      <button class="btn w-100 mb-3" style="background-color: rgba(0, 53, 75, 1);color: white;">Add to Cart</button>
+    </div>
+
+  </div>
+</div>
+
+<div class="container my-5 pt-5 pb-5 ">
+  <div class=" border-0 rounded-4 shadow-sm overflow-hidden">
+    <div class="row g-0 align-items-center flex-column flex-md-row w-100" style="background-color: #B7EEF5;">
+      
+      <div class="col-12 col-md-6 p-5 text-center text-md-start">
+        <h2 class="fw-bold mb-3">Elegance in Every Bottle</h2>
+        <p class="text-muted mb-4">Discover timeless fragrances crafted for every moment</p>
+        <a href="#" class="btn px-4 py-2 rounded-3" 
+           style="background-color: rgba(0, 53, 75, 1);color: white;">Shop Now</a>
+      </div>
+
+      <div class="col-12 col-md-6">
+        <img src="perf.png" alt="Perfume Bottle" class="img-fluid w-100 h-100 object-fit-cover">
+      </div>
+
+    </div>
+  </div>
+</div>
+
+<div class="py-5 mt-5" style="background-color: #8BB8BE;">
+    <div class="container">
+        <div class="row">
+            <div class="col-md-3 mb-4">
+                <h2 class="fw-bold fs-3" style="color: #00354B; margin-top: 80px;">Fragranzia</h2>
+            </div>
+            <div class="col-md-3 mb-4 ms-4" style="margin-right: 10px;">
+                <h6 class="fw-bold" style="margin-bottom: 30px;">Pages</h6>
+                <ul class="list-unstyled">
+                    <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted">Home</a></li>
+                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Products</a></li>
+                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Gifting</a></li>
+                    <li class="mb-2"><a href="about.html" class="text-decoration-none text-muted">About</a></li>
+                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Profile</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-2 mb-3 ms-4" style="margin-right: 10px;">
+                <h6 class="fw-bold" style="margin-bottom: 30px;">Quick links</h6>
+                <ul class="list-unstyled">
+                  <li class="mb-4"><a href="i" class="text-decoration-none text-muted">Privacy policy</a></li>
+                  <li class="mb-4"><a href="#" class="text-decoration-none text-muted">Terms and<br>conditions</a></li>
+                  <li class="mb-4"><a href="#" class="text-decoration-none text-muted">FAQs</a></li>
+                  <li class="mb-4"><a href="#" class="text-decoration-none text-muted">Customer<br>service</a></li>
+                </ul>
+            </div>
+
+            <div class="col-md-3 mb-4 ms-4">
+                <p class="mb-2 small text-muted"><img src="ic_outline-mail.png" style="width: 20px; height: 20px; margin-right: 10px;">ftrafurniture@gmail.com</p>
+                <p class="mb-2 small text-muted"><img src="tdesign_call.png" style="width: 20px; height: 20px; margin-right: 10px;">+91 9876543210</p>
+                <h6 class="fw-bold mt-5">Social Media</h6>
+                <div class="d-flex gap-3 fs-5 mb-3" style="line-height: 1.3;">
+                    <a href="#" class="text-muted"><img src="Group.png" style="width: 20px; height: 20px;"></a>
+                    <a href="#" class="text-muted"><img src="Group (1).png" style="width: 20px; height: 20px;"></a>
+                    <a href="#" class="text-muted"><img src="Group (2).png" style="width: 20px; height: 20px;"></a>
+                    <a href="#" class="text-muted"><img src="Group (3).png" style="width: 20px; height: 20px;"></a>
+                    <a href="#" class="text-muted"><img src="circum_linkedin.png" style="width: 20px; height: 20px;"></a>
+                </div>
+            </div>
+        </div>
+    </div>
+<hr style="height: 3px; background-color: #000; color: #000; border: none; margin-top: 1rem;">
+
+      <div class="container">
+        <div class="d-flex justify-content-between align-items-center flex-wrap small text-muted">
+            <div class="text-start d-flex gap-4 small flex-wrap small text-muted">
+                <a href="#" class="text-decoration-none text-muted fw-bold">Web Accessibility</a>|
+                <a href="#" class="text-decoration-none text-muted fw-bold">Terms of use</a>| 
+                <a href="#" class="text-decoration-none text-muted fw-bold">Privacy statement</a>|
+                <a href="#" class="text-decoration-none text-muted fw-bold">Contact us</a>
+            </div>
+          <p class="mb-0 fw-bold">&copy;Copyright 2024 fragranzia Company. All Rights Reserved.</p>
+        </div>
+    </div>
+</div>
+
+   
+</body>
+</html>
