@@ -34,6 +34,13 @@
                 margin-top: -90px;
           }
         }
+        .navbar-nav .nav-link {
+          font-weight: normal;
+          transition: font-weight 0.2s ease;
+      }
+      .navbar-nav .nav-link.active {
+          font-weight: bold;
+      }
 
 </style>
 <body>
@@ -49,7 +56,7 @@
                 <div class=" d-flex align-items-center gap-4 flex-wrap mt-3 mt-lg-0" style="margin-left: 450px;">
                     <div class="navbar-nav d-flex align-items-center flex-wrap gap-3 mb-0">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html" style="color: rgb(38, 38, 79);">Home</a>
+                            <a class="nav-link " aria-current="page" href="index.html" style="color: rgb(38, 38, 79);">Home</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="products.html" style="color: rgb(38, 38, 79);">Products</a>
@@ -58,7 +65,7 @@
                             <a class="nav-link" href="#" style="color: rgb(38, 38, 79);">Gifting</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#" style="color: rgb(38, 38, 79);">About</a>
+                            <a class="nav-link active" href="#" style="color: rgb(38, 38, 79);">About</a>
                         </li>
                     </div>
                     <form class="d-flex" role="search">

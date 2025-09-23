@@ -57,6 +57,13 @@
             margin-left: 6rem !important;
           }
         }
+      .navbar-nav .nav-link {
+          font-weight: normal;
+          transition: font-weight 0.2s ease;
+      }
+      .navbar-nav .nav-link.active {
+          font-weight: bold;
+      }
     </style>
 </head>
 <body>
@@ -72,10 +79,10 @@
                 <div class=" d-flex align-items-center gap-4 flex-wrap mt-3 mt-lg-0" style="margin-left: 450px;">
                     <div class="navbar-nav d-flex align-items-center flex-wrap gap-3 mb-0">
                         <li class="nav-item">
-                            <a class="nav-link active" aria-current="page" href="index.html" style="color: rgb(38, 38, 79);">Home</a>
+                            <a class="nav-link" aria-current="page" href="index.html" style="color: rgb(38, 38, 79);">Home</a>
                         </li>
                         <li class="nav-item">
-                            <a class="nav-link" href="#" style="color: rgb(38, 38, 79);">Products</a>
+                            <a class="nav-link active" href="#" style="color: rgb(38, 38, 79);">Products</a>
                         </li>
                         <li class="nav-item">
                             <a class="nav-link" href="#" style="color: rgb(38, 38, 79);">Gifting</a>
@@ -240,7 +247,7 @@
                 <h6 class="fw-bold" style="margin-bottom: 30px;">Pages</h6>
                 <ul class="list-unstyled">
                     <li class="mb-2"><a href="index.html" class="text-decoration-none text-muted">Home</a></li>
-                    <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Products</a></li>
+                    <li class="mb-2"><a href="products.html" class="text-decoration-none text-muted">Products</a></li>
                     <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Gifting</a></li>
                     <li class="mb-2"><a href="about.html" class="text-decoration-none text-muted">About</a></li>
                     <li class="mb-2"><a href="#" class="text-decoration-none text-muted">Profile</a></li>
